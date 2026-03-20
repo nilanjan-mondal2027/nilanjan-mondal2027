@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hey, I'm Nilanjan 👋
 
-<!--
-**nilanjan-mondal2027/nilanjan-mondal2027** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 17-year-old IB student.
 
-Here are some ideas to get you started:
+I care about building things that are real and honest — tools that 
+actually get used, systems that are hard to game, solutions that 
+solve problems for real people.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm deeply interested in machine learning, business technology, and 
+understanding how intelligent systems work from the inside out — not 
+just how to use them.
+
+---
+
+## A Bit About Me
+
+- ♟️  Chess Club VP 
+- 🎭 Playing Wajid Ali Shah on stage (yes, the Nawab)
+- 🌍 Learning German 
+- 🤝 Volunteer educator at Changemakers
+- 📐 I once modelled a neural network using just math. No libraries.
+
+---
+
+*Projects arriving post-May 2026 — some things are worth doing right.*
